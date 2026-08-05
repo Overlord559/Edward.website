@@ -38,18 +38,18 @@ To add a slide: add another `<li class="carousel__slide">` with an
 `<img ... data-fallback="shot">` in `index.html` and a matching file here.
 Dots and navigation update automatically.
 
-### BidSignal screenshot status (2026-06-24)
+### BidSignal screenshot status (2026-08-05)
 
-All six carousel slides are **fresh signed-in private-beta captures** (1440×1000 PNG) from local demo (`localhost:3000`). No desktop wallpaper, sign-in screens, email, API keys, or billing IDs included.
+All six carousel slides are signed-in private-beta captures (1440×1000 PNG) from local demo (`localhost:3000`). Five slides were re-cleaned on 2026-08-05 to remove a 107px Cursor/IDE strip captured on the left edge; `bidsignal-02-opportunity-detail-cmmc.png` also had an OS window-switcher overlay trimmed from the bottom. `bidsignal-05-pricing.png` was already clean and unchanged.
 
 | File | Route | Status |
 | ---- | ----- | ------ |
-| `bidsignal-01-discover.png` | `/discover` | **Fresh** — ranked opportunity cards |
-| `bidsignal-02-opportunity-detail-cmmc.png` | `/opportunities/[id]` | **Fresh** — quick decision, strategic path, bid reality |
-| `bidsignal-03-queue.png` | `/queue` | **Fresh** — Today's Queue |
-| `bidsignal-04-targeting-profile.png` | `/targeting-profile` | **Fresh** — workspace targeting profile |
-| `bidsignal-05-pricing.png` | `/pricing` | **Fresh** — pricing tiers |
-| `bidsignal-06-account.png` | `/account` | **Fresh** — billing & account (no PII) |
+| `bidsignal-01-discover.png` | `/discover` | **Clean** — ranked opportunity cards |
+| `bidsignal-02-opportunity-detail-cmmc.png` | `/opportunities/[id]` | **Clean** — quick decision, strategic path, bid reality |
+| `bidsignal-03-queue.png` | `/queue` | **Clean** — Today's Queue |
+| `bidsignal-04-targeting-profile.png` | `/targeting-profile` | **Clean** — workspace targeting profile |
+| `bidsignal-05-pricing.png` | `/pricing` | **Clean** — pricing tiers (unchanged) |
+| `bidsignal-06-account.png` | `/account` | **Clean** — billing & account (no PII) |
 
 Legacy root files `bidsignal-1.png` … `bidsignal-5.png` are **not referenced** in `index.html`; safe to archive.
 
