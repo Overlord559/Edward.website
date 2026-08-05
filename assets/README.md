@@ -32,6 +32,7 @@ Recommended size: **1440×1000**, PNG or JPG. Carousels use `carousel--contain` 
 | StoneOS / Operator Brain | `operator-brain-1-v2.png` … `operator-brain-5-v3.png` |
 | BidSignal        | `bidsignal/bidsignal-01-discover.png` … `bidsignal-06-account.png` |
 | Opslayer         | `opslayer-1.png` … `opslayer-5.png` |
+| GLP-1 Daily Guidance App (working title Phase) | `phase/phase-01-today.png` … `phase-06-history.png` |
 
 To add a slide: add another `<li class="carousel__slide">` with an
 `<img ... data-fallback="shot">` in `index.html` and a matching file here.
@@ -54,7 +55,7 @@ Legacy root files `bidsignal-1.png` … `bidsignal-5.png` are **not referenced**
 
 ### Stone Colognes screenshot inventory (2026-06)
 
-Seven **portfolio-safe** captures (1440×1000 PNG) copied from `C:\dev\stone-colognes\docs\portfolio-screenshots\` into `assets/projects/stone-colognes/`. Internal sensual fragrance imagery is **not** used. Compare and formula-detail captures were excluded.
+Seven captures (1440×1000 PNG) copied from `C:\dev\stone-colognes\docs\portfolio-screenshots\` into `assets/projects/stone-colognes/`. Compare and formula-detail captures were excluded.
 
 | File | Source (Stone Colognes) | Route / purpose |
 | ---- | ------------------------- | --------------- |
@@ -66,7 +67,20 @@ Seven **portfolio-safe** captures (1440×1000 PNG) copied from `C:\dev\stone-col
 | `stone-colognes-06-reference-library.png` | `…-07-reference-library.png` | `/reference` — safety & glossary |
 | `stone-colognes-07-bench-mode.png` | `…-09-bench-mode.png` | `/bench/:id` — step-by-step mixing |
 
-**Not used:** `stone-colognes-05-formula-compare.png`, `stone-colognes-08-formula-detail.png` (internal promo art risk).
+**Not used:** `stone-colognes-05-formula-compare.png`, `stone-colognes-08-formula-detail.png`.
+
+### GLP-1 Daily Guidance App screenshot inventory (2026-08)
+
+Six portrait mobile captures (430×932 PNG) from Expo web demo with `?portfolioDemo=1`.
+
+| File | Route | Notes |
+| ---- | ----- | ----- |
+| `phase-01-today.png` | `/today?portfolioDemo=1` | Next Best Move + Low-Appetite entry |
+| `phase-02-low-appetite.png` | `/low-appetite?portfolioDemo=1` | Exactly three rescue options + filters |
+| `phase-03-quick-log.png` | `/quick-log?type=water&portfolioDemo=1` | Water Quick Log |
+| `phase-04-routine-score.png` | `/routine-score?portfolioDemo=1` | Score with category breakdown |
+| `phase-05-trends.png` | `/trends?portfolioDemo=1` | Observational 7-day trends |
+| `phase-06-history.png` | `/history?portfolioDemo=1` | History with Edit / Favorite / Log again |
 
 ### Unreferenced on-disk assets
 

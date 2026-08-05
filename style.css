@@ -42,6 +42,7 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: 88px;
   -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
 }
 
 body {
@@ -496,11 +497,25 @@ strong {
   position: relative;
   z-index: 4;
   max-width: 860px;
+  isolation: isolate;
+}
+.hero__inner > :not(.reticle--hero) {
+  position: relative;
+  z-index: 1;
 }
 .reticle--hero {
-  inset: clamp(-1rem, -2vw, -1.75rem) auto auto clamp(-0.5rem, -2vw, -1.5rem);
-  width: min(560px, 86vw);
-  height: clamp(280px, 42vh, 420px);
+  z-index: 0;
+  top: clamp(-3rem, -5vw, -4rem);
+  left: clamp(-2.5rem, -5vw, -3.5rem);
+  right: auto;
+  bottom: auto;
+  width: min(480px, 72vw);
+  height: clamp(200px, 30vh, 280px);
+  pointer-events: none;
+}
+.reticle--hero .reticle__bl,
+.reticle--hero .reticle__br {
+  display: none;
 }
 .reticle--hero i {
   width: 26px;
@@ -898,6 +913,8 @@ body.is-ready .hero__scroll { animation-delay: 1.3s; }
 .project__media {
   position: relative;
   padding: 12px;
+  min-width: 0;
+  overflow: hidden;
 }
 .project__index {
   font-size: 0.72rem;
@@ -1080,6 +1097,54 @@ body.is-ready .hero__scroll { animation-delay: 1.3s; }
   object-fit: contain;
   object-position: top center;
   background: #080705;
+}
+/* Phase — portrait mobile captures centered in a restrained phone frame */
+.project--phase .carousel {
+  background: #0a0e14;
+}
+.project--phase .carousel__slide {
+  aspect-ratio: 4 / 5;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(ellipse at center, rgba(138, 153, 181, 0.08), transparent 62%),
+    #0a0e14;
+}
+.project--phase .phone-frame {
+  height: min(90%, 540px);
+  width: auto;
+  aspect-ratio: 430 / 932;
+  max-width: min(48%, 280px);
+  border-radius: 28px;
+  border: 1px solid rgba(138, 153, 181, 0.28);
+  box-shadow:
+    0 0 0 1px rgba(10, 14, 20, 0.85),
+    0 18px 40px rgba(0, 0, 0, 0.45);
+  overflow: hidden;
+  background: #05070b;
+}
+.project--phase .phone-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  background: #05070b;
+}
+@media (max-width: 900px) {
+  .project--phase .carousel__slide {
+    aspect-ratio: 3 / 4;
+  }
+  .project--phase .phone-frame {
+    max-width: min(68%, 300px);
+    height: min(88%, 520px);
+  }
+}
+@media (max-width: 560px) {
+  .project--phase .phone-frame {
+    max-width: min(78%, 320px);
+    height: min(90%, 500px);
+    border-radius: 24px;
+  }
 }
 .carousel__btn {
   position: absolute;
@@ -1547,6 +1612,14 @@ body.lightbox-open {
 }
 
 /* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+  .reticle--hero {
+    width: min(380px, 68vw);
+    height: clamp(160px, 24vh, 220px);
+    top: -2rem;
+    left: -1.5rem;
+  }
+}
 @media (max-width: 880px) {
   .about__grid,
   .service__grid,
@@ -1595,12 +1668,25 @@ body.lightbox-open {
   }
 }
 
+@media (max-width: 768px) {
+  .reticle--hero .reticle__tr {
+    display: none;
+  }
+  .reticle--hero {
+    width: min(260px, 58vw);
+    height: 100px;
+    top: -1.25rem;
+    left: -0.75rem;
+  }
+}
+
 @media (max-width: 540px) {
   .stats { grid-template-columns: repeat(2, 1fr); gap: 1.25rem 0.75rem; }
   .contact__links a { grid-template-columns: 1fr auto; }
   .contact__label { grid-column: 1 / -1; }
   .hero__cta { flex-direction: column; align-items: stretch; }
   .btn { justify-content: center; }
+  .reticle--hero { display: none; }
 }
 
 /* ---------- Reduced motion ---------- */
